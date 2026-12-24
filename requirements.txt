@@ -1,0 +1,17 @@
+# LangChain 的核心接口、Prompt/Parser 链和文本切分器。
+langchain>=1.0,<2
+langchain-text-splitters>=1.0,<2
+
+# 让 LangChain 通过 Ollama 或 OpenAI 兼容 Provider 调用本地/远端模型。
+langchain-ollama>=1.0,<2
+langchain-openai>=1.0,<2
+
+# 本地 MySQL 与 Redis 的 Python 驱动。
+mysql-connector-python>=9.0,<10
+redis>=6.0,<8
+
+# 让 PDF 文本提取更完整。
+pypdf>=5.0,<7
+
+# 读取 Word DOCX 正文和表格。
+python-docx>=1.1,<2
